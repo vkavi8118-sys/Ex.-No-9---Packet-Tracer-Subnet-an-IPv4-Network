@@ -20,6 +20,7 @@ ________________________________________
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________<br>
 # Network Topology Diagram
+<img width="1276" height="630" alt="Screenshot 2026-12-09 232302" src="https://github.com/user-attachments/assets/6606b11f-a816-4b42-a0eb-8720ffa1938e" />
 
 ________________________________________<br>
 # Addressing Table
